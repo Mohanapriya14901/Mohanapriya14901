@@ -1,10 +1,12 @@
- I'm Mohanapriya Arumugam
+# Hi 👋, I'm Mohanapriya Arumugam
 
 🎓 Computer Science Engineering Student  
 ☕ Java Backend Developer | 🚀 DevOps Enthusiast  
 💡 Building scalable, backend-driven applications
 
- 👩‍💻 About Me
+---
+
+## 👩‍💻 About Me
 I am a Computer Science Engineering student with a strong focus on **Java backend development**
 and **DevOps practices**.  
 I enjoy designing **scalable, secure, and maintainable backend systems** and
@@ -14,6 +16,8 @@ working with modern tools that support CI/CD and cloud-native development.
 - 🌱 Learning: **Spring Boot, Microservices, Docker, Kubernetes**
 - ⚙️ Interested in: **Backend architecture, CI/CD, Cloud & DevOps**
 - 💬 Ask me about: **Java, REST APIs, SQL, DevOps tools**
+
+---
 
 ## 🛠 Core Tech Stack (Primary Focus)
 
@@ -65,7 +69,6 @@ working with modern tools that support CI/CD and cloud-native development.
 ---
 
 ## 📫 Connect With Me
-- 🔗 LinkedIn: https://linkedin.com/in/your-link  
 - 📧 Email: mohanapriyaarumugam662@gmail.com
 
 ---
